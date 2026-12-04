@@ -111,3 +111,4 @@ fengyue.org
 aifengyueapp.com.cn
 fengyue-ai.cloud
 aifengyuezh.com
+demo.artureanec.com
