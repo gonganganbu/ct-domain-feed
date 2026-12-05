@@ -112,3 +112,4 @@ aifengyueapp.com.cn
 fengyue-ai.cloud
 aifengyuezh.com
 demo.artureanec.com
+auckam.com
